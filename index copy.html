@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog de Química</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-principal: #f4f7f6;
+            --bg-card: #ffffff;
+            --cor-primaria: #0f172a; /* Azul escuro profundo */
+            --cor-secundaria: #0284c7; /* Azul químico */
+            --cor-detalhe: #0d9488; /* Verde menta/cloro */
+            --cor-texto: #334155;
+            --cor-texto-suave: #64748b;
+            --borda-raio: 12px;
+            --sombra: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            --transicao: all 0.3s ease;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-principal);
+            color: var(--cor-texto);
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--cor-primaria), var(--cor-secundaria));
+            color: #ffffff;
+            text-align: center;
+            max-width: 800px;
+            margin: 40px auto 24px auto;
+            padding: 40px 24px;
+            border-radius: var(--borda-raio);
+            box-shadow: var(--sombra);
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 12px;
+            font-weight: 700;
+            letter-spacing: -0.05em;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #e2e8f0;
+            font-weight: 400;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 24px; /* Espaço entre os posts */
+        }
+
+        article {
+            background-color: var(--bg-card);
+            border-radius: var(--borda-raio);
+            box-shadow: var(--sombra);
+            padding: 24px;
+            display: flex;
+            gap: 24px;
+            align-items: center;
+            transition: var(--transicao);
+        }
+
+        /* Efeito de flutuar ao passar o mouse no post */
+        article:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+        }
+
+        img {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 50%; /* Foto redonda estilo avatar */
+            border: 3px solid #e2e8f0;
+            background-color: var(--bg-principal);
+        }
+
+        .conteudo-post {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            flex: 1;
+        }
+
+        article h2 {
+            font-size: 1.4rem;
+            color: var(--cor-primaria);
+            font-weight: 600;
+        }
+
+        .artigo-autor {
+            font-size: 0.85rem;
+            color: var(--cor-detalhe);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            font-weight: 700;
+        }
+
+        .texto-post {
+            font-size: 1rem;
+            color: var(--cor-texto-suave);
+        }
+
+        .botoes-reacao {
+            display: flex;
+            gap: 12px;
+            margin-top: 8px;
+        }
+
+        button {
+            background-color: var(--bg-principal);
+            border: 1px solid #e2e8f0;
+            padding: 8px 16px;
+            border-radius: 20px; /* Botões arredondados estilo pílula */
+            cursor: pointer;
+            font-family: inherit;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--cor-texto);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            transition: var(--transicao);
+        }
+
+        button:hover {
+            background-color: #e2e8f0;
+            transform: scale(1.05);
+        }
+
+        /* Estilo para quando o botão for clicado (Ativo) */
+        button.ativo {
+            background-color: #dbeafe;
+            border-color: #bfdbfe;
+            color: var(--cor-secundaria);
+        }
+
+        /* Responsividade para telas menores (celulares) */
+        @media (max-width: 600px) {
+            article {
+                flex-direction: column;
+                text-align: center;
+                align-items: center;
+            }
+
+            .botoes-reacao {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Meu blog sobre curiosidades da Química</h1>
+        <p>Vou compartilhar conhecimentos sobre o mundo da química no cotidiano!</p>
+    </header>
+    <main>
+        <article>
+            <img src="imagem-blog.png"
+                alt="Logotipo conceitual de tecnologia e educação: um livro aberto de onde emerge um cérebro digital brilhante.">
+            <div class="conteudo-post">
+                <h2>Meu primeiro post</h2>
+                <p class="artigo-autor">Por: Gabriel Jordão</p>
+                <p class="texto-post">Boas-vindas ao meu novo blog! Aqui vou compartilhar dicas de programação e curiosidades da área de tecnologia.</p>
+                <div class="botoes-reacao">
+                    <button class="btn-reacao">❤️ <span>0</span></button>
+                    <button class="btn-reacao">👍 <span>0</span></button>
+                </div>
+            </div>
+        </article>
+
+        <article>
+            <img src="imagem-blog.png"
+                alt="Logotipo conceitual de tecnologia e educação: um livro aberto de onde emerge um cérebro digital brilhante.">
+            <div class="conteudo-post">
+                <h2>Meu segundo post</h2>
+                <p class="artigo-autor">Por: Gabriel Jordão</p>
+                <p class="texto-post">Boas-vindas ao meu novo blog! Aqui vou compartilhar dicas de programação e curiosidades da área de tecnologia.</p>
+                <div class="botoes-reacao">
+                    <button class="btn-reacao">❤️ <span>0</span></button>
+                    <button class="btn-reacao">👍 <span>0</span></button>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <script>
+        const botoes = document.querySelectorAll(".btn-reacao");
+
+        botoes.forEach(botao => {
+            let curtiu = false;
+            
+            botao.addEventListener("click", () => {
+                let contador = botao.querySelector("span");
+                
+                if (!curtiu) {
+                    contador.textContent++;
+                    botao.classList.add("ativo"); // Adiciona cor visual de ativo
+                    curtiu = true;
+                } else {
+                    contador.textContent--;
+                    botao.classList.remove("ativo"); // Remove a cor de ativo
+                    curtiu = false;
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
